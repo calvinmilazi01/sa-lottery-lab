@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T02:42:35.141Z",
+ "generated": "2026-12-05T09:02:43.769Z",
  "date": "2026-12-05",
  "settings": {
   "window": 30,
@@ -523,7 +523,7 @@
      "score": 1.54
     }
    ],
-   "jackpot": 600000,
+   "jackpot": 500000,
    "odds": "1 in 376 992",
    "previous": {
     "date": "2026-12-04",
@@ -662,7 +662,7 @@
      "score": 3.82
     }
    ],
-   "jackpot": 40000000,
+   "jackpot": 45000000,
    "odds": "1 in 33 900 160",
    "previous": {
     "date": "2026-12-04",
@@ -801,7 +801,7 @@
      "score": 3.79
     }
    ],
-   "jackpot": 5000000,
+   "jackpot": 7000000,
    "odds": "1 in 33 900 160",
    "previous": {
     "date": "2026-12-04",
