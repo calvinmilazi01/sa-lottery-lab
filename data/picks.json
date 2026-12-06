@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-06T14:12:59.851Z",
- "date": "2026-12-06",
+ "generated": "2026-12-06T20:30:25.780Z",
+ "date": "2026-12-07",
  "settings": {
   "window": 30,
   "halfLife": 8,
@@ -464,19 +464,19 @@
   },
   "daily": {
    "name": "Daily Lotto",
-   "date": "2026-12-06",
-   "basedOn": 2820,
+   "date": "2026-12-07",
+   "basedOn": 2821,
    "tickets": [
     {
      "t": [
       6,
-      21,
+      15,
       22,
       26,
       35
      ],
      "pb": null,
-     "score": 2.8
+     "score": 2.64
     },
     {
      "t": [
@@ -487,69 +487,57 @@
       26
      ],
      "pb": null,
-     "score": 2.33
+     "score": 2.62
     },
     {
      "t": [
-      14,
+      9,
       15,
-      17,
-      21,
-      26
+      22,
+      28,
+      33
      ],
      "pb": null,
-     "score": 1.97
+     "score": 2.18
     },
     {
      "t": [
       4,
+      15,
       18,
       22,
-      31,
-      33
+      31
      ],
      "pb": null,
-     "score": 1.83
+     "score": 1.85
     },
     {
      "t": [
-      14,
-      17,
+      4,
+      9,
+      21,
       22,
-      33,
       35
      ],
      "pb": null,
-     "score": 1.7
+     "score": 1.83
     }
    ],
-   "jackpot": 300000,
+   "jackpot": 500000,
    "odds": "1 in 376 992",
    "previous": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "draw": {
      "n": [
-      22,
-      28,
-      31,
-      33,
-      35
+      1,
+      9,
+      12,
+      15,
+      22
      ],
      "b": null
     },
     "tickets": [
-     {
-      "t": [
-       9,
-       17,
-       18,
-       22,
-       26
-      ],
-      "pb": null,
-      "matches": 1,
-      "bonus": false
-     },
      {
       "t": [
        6,
@@ -557,6 +545,18 @@
        22,
        26,
        35
+      ],
+      "pb": null,
+      "matches": 1,
+      "bonus": false
+     },
+     {
+      "t": [
+       9,
+       17,
+       18,
+       22,
+       26
       ],
       "pb": null,
       "matches": 2,
@@ -571,31 +571,31 @@
        26
       ],
       "pb": null,
-      "matches": 0,
-      "bonus": false
-     },
-     {
-      "t": [
-       6,
-       15,
-       18,
-       26,
-       29
-      ],
-      "pb": null,
-      "matches": 0,
+      "matches": 1,
       "bonus": false
      },
      {
       "t": [
        4,
-       9,
-       21,
-       26,
-       29
+       18,
+       22,
+       31,
+       33
       ],
       "pb": null,
-      "matches": 0,
+      "matches": 1,
+      "bonus": false
+     },
+     {
+      "t": [
+       14,
+       17,
+       22,
+       33,
+       35
+      ],
+      "pb": null,
+      "matches": 1,
       "bonus": false
      }
     ]
